@@ -29,3 +29,7 @@
 @media(max-width:650px){.dealer-list{grid-template-columns:1fr}.sector-grid article h2{font-size:32px}}
 
 .page-intro .button{margin-top:26px}
+
+/* Feedback for the local email-draft form */
+.draft-field-error,.draft-validation-summary{display:block;color:#8e2824;background:#fff2ef;border-radius:4px;padding:.4rem .55rem;font-size:.9rem;font-weight:600;line-height:1.4}
+.draft-validation-summary[hidden]{display:none}

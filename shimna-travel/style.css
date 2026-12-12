@@ -8,3 +8,7 @@
 /* Readable visitor copy and controls; small type is reserved for secondary metadata. */
 .service p,.about-content p:not(.eyebrow),details p{font-size:16px}
 .form-grid label,.service-link,.nav nav,.button,.text-link{font-size:14px}
+
+/* Feedback for the local email-draft form */
+.draft-field-error,.draft-validation-summary{display:block;color:#8e2824;background:#fff2ef;border-radius:4px;padding:.4rem .55rem;font-size:.9rem;font-weight:600;line-height:1.4}
+.draft-validation-summary[hidden]{display:none}

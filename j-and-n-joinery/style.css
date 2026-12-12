@@ -15,3 +15,7 @@
 @media(max-width:360px){.spa-pallet-services .brand{font-size:15px}.spa-pallet-services .brand small{font-size:7px}.spa-pallet-services .hero .button{gap:12px;padding:14px 15px}}
 .proof>div{min-width:0}
 @media(max-width:360px){.spa-pallet-services .proof{padding:22px 12px;gap:8px}.spa-pallet-services .proof strong{font-size:14px}.spa-pallet-services .proof>div{padding-right:6px}}
+
+/* Feedback for the local email-draft form */
+.draft-field-error,.draft-validation-summary{display:block;color:#8e2824;background:#fff2ef;border-radius:4px;padding:.4rem .55rem;font-size:.9rem;font-weight:600;line-height:1.4}
+.draft-validation-summary[hidden]{display:none}
